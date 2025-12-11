@@ -2,7 +2,7 @@
 
 client_id = "e7c4325025225d051171ddcc7b1d782c"
 name = "Email Subscription"
-application_url = "https://email-shopify.onrender.com"
+application_url = "https://email-shopify-production.up.railway.app/"
 embedded = true
 
 [webhooks]
@@ -28,3 +28,6 @@ use_legacy_install_flow = false
 
 [auth]
 redirect_urls = [ ]
+
+[build]
+automatically_update_urls_on_dev = true
